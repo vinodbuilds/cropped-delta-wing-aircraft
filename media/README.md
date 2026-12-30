@@ -1,20 +1,26 @@
 # Project media
 
-Upload photographs, diagrams, and videos that help explain the aircraft and its development.
+Store original photographs, diagrams, renders, and videos that document the aircraft and its development.
 
-Suggested organization:
+## Suggested structure
+
 ```text
 media/
 ├── README.md
 ├── aircraft/
+├── cad-renders/
 ├── build-process/
 ├── components/
 └── flight-tests/
 ```
 
-Guidelines:
-- Prefer clear, original, high-resolution images.
-- Use descriptive filenames, for example `aircraft-top-view.jpg`.
-- Add a short caption or context when the image is not self-explanatory.
-- Avoid duplicate images and very large uncompressed files.
-- Obtain permission before publishing photographs containing other people.
+## Useful shots
+
+- Full aircraft: top, side, front, and isometric views.
+- Cropped delta wing and winglet details.
+- Elevons, rudder, and vertical stabilizers.
+- Fuselage and internal component layout.
+- Fabrication and assembly stages.
+- Flight-test footage, if available.
+
+Use descriptive filenames such as `aircraft-top-view.jpg` or `winglet-detail.jpg`. Add captions where the context is not obvious. Prefer original high-resolution media and obtain permission before publishing identifiable images of other people.
