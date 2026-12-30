@@ -1,17 +1,16 @@
 # Project documentation
 
-Store project reports and written engineering documentation here.
+This folder contains the written technical record for the Aero Club Nitte cropped delta-wing RC aircraft group project.
 
-Suggested contents:
-- Final project report (PDF).
-- Design rationale and configuration notes.
-- Engineering calculations and references.
-- Bill of materials (BOM), if available.
-- Revision history and meeting or review notes, where appropriate.
+## Main document
 
-Suggested naming:
-- `cropped-delta-wing-project-report.pdf`
-- `design-notes.md`
-- `references.md`
+- [Final project report](final-project-report.md) — organized Markdown transcription of the supplied final report, including design approach, airfoil comparison, wing and fuselage geometry, control surfaces, material selection, electronics, weight breakdown, software, and references.
 
-Use descriptive filenames and include revision/date information when documents are updated. Do not upload confidential or third-party material without permission.
+## Recommended additions
+
+- Original final report PDF, if available.
+- Supporting calculation sheets and component datasheets.
+- XFLR5/ANSYS methodology notes and analysis assumptions.
+- Revision notes for corrections to the report.
+
+Keep the original report unchanged when uploading it. Treat the Markdown document as a readable companion, not a replacement for the source report. Check calculations and units against original working files before using them for engineering decisions.
